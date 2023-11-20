@@ -16,7 +16,7 @@
 | -------------------------------------- | ------------------------------------------ | ------------------------------------------- |
 | ![안승지](https://github.com/s-ja.png) | ![강보경](https://github.com/hungerbk.png) | ![김진주](https://github.com/pearlKinn.png) |
 
-## Daily scrum (July)
+## Daily scrum (NOV)
 
 | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
