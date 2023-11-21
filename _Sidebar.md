@@ -1,4 +1,4 @@
-# [Home](https://github.com/pie-sfac/1-16-careMango/wiki)
+# [Home](https://github.com/techitPlus-FE-team3/open_market_projerct/wiki)
 
 # Agile Process
 
