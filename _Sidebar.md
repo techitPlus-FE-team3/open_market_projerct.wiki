@@ -6,7 +6,7 @@
 <summary>Daily Scrum</summary>
 <ul>
 <li><a href="">23.11.20</a></li>
-<li><a href="">23.11.21</a></li>
+<li><a href="https://github.com/techitPlus-FE-team3/open_market_projerct/wiki/23.11.21_dailyScrum">23.11.21</a></li>
 </ul>
 </details>
 
