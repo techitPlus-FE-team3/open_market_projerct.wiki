@@ -36,4 +36,8 @@
 <br/>
 </div>
 
+<div align="center">
+
 ![footer](https://capsule-render.vercel.app/api?section=footer&type=waving&color=0:FFFFFF,100:FD9500)
+
+</div>
