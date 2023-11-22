@@ -7,9 +7,9 @@
 <ul>
 <li><a href="https://github.com/techitPlus-FE-team3/open_market_projerct/wiki/23.11.20_dailyScrum">23.11.20</a></li>
 <li><a href="https://github.com/techitPlus-FE-team3/open_market_projerct/wiki/23.11.21_dailyScrum">23.11.21</a></li>
-<li><a href="">23.11.22</a></li>
-<li><a href="">23.11.23</a></li>
-<li><a href="">23.11.24</a></li>
+<li><a href="https://github.com/techitPlus-FE-team3/open_market_projerct/wiki/23.11.22_dailyScrum">23.11.22</a></li>
+<li><a href="https://github.com/techitPlus-FE-team3/open_market_projerct/wiki/23.11.23_dailyScrum">23.11.23</a></li>
+<li><a href="https://github.com/techitPlus-FE-team3/open_market_projerct/wiki/23.11.24_dailyScrum">23.11.24</a></li>
 </ul>
 </details>
 <details> 
