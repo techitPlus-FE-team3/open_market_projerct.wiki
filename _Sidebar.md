@@ -1,4 +1,4 @@
-# 🏠[Home](https://github.com/techitPlus-FE-team3/open_market_projerct/wiki)
+# 🏠 [Home](https://github.com/techitPlus-FE-team3/open_market_projerct/wiki)
 
 # 🙏 Agile Process
 <h2>📝 Daily Scrum<h2>
