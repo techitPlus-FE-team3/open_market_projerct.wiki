@@ -1,21 +1,38 @@
 # [Home](https://github.com/techitPlus-FE-team3/open_market_projerct/wiki)
 
 # Agile Process
-
+<h2>Daily Scrum<h2>
 <details> 
-<summary>Daily Scrum</summary>
+<summary>1주차(23.11.20~23.11.26)</summary>
 <ul>
 <li><a href="">23.11.20</a></li>
 <li><a href="https://github.com/techitPlus-FE-team3/open_market_projerct/wiki/23.11.21_dailyScrum">23.11.21</a></li>
+<li><a href="">23.11.22</a></li>
+<li><a href="">23.11.23</a></li>
+<li><a href="">23.11.24</a></li>
+</ul>
+</details>
+<details> 
+<summary>2주차(23.11.27~23.12.03)</summary>
+<ul>
+<li><a href="">23.11.27</a></li>
+<li><a href="">23.11.28</a></li>
+<li><a href="">23.11.29</a></li>
+<li><a href="">23.11.30</a></li>
+<li><a href="">23.12.01</a></li>
 </ul>
 </details>
 
-<details> 
-<summary>Weekly Session</summary>
+<h2>Weekly Session<h2>
+
 <ul>
-<li><a href="">23.11.20</a></li>
+<li><a href="">1주차(23.11.20~23.11.26)</a></li>
+<li><a href="">2주차(23.11.27~23.12.03)</a></li>
+<li><a href="">3주차(23.12.04~23.12.10)</a></li>
+<li><a href="">4주차(23.12.11~23.12.17)</a></li>
+<li><a href="">5주차(23.12.18~23.12.26)</a></li>
 </ul>
-</details>
+
 
 # Ground Rule
 
