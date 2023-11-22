@@ -1,7 +1,7 @@
-# [Home](https://github.com/techitPlus-FE-team3/open_market_projerct/wiki)
+# 🏠[Home](https://github.com/techitPlus-FE-team3/open_market_projerct/wiki)
 
-# Agile Process
-<h2>Daily Scrum<h2>
+# 🙏 Agile Process
+<h2>📝 Daily Scrum<h2>
 <details> 
 <summary>1주차(23.11.20~23.11.26)</summary>
 <ul>
@@ -23,8 +23,8 @@
 </ul>
 </details>
 
-<h2>Weekly Session<h2>
-
+<h2>📆 Weekly Session<h2>
+<detail>
 <ul>
 <li><a href="">1주차(23.11.20~23.11.26)</a></li>
 <li><a href="">2주차(23.11.27~23.12.03)</a></li>
@@ -32,9 +32,9 @@
 <li><a href="">4주차(23.12.11~23.12.17)</a></li>
 <li><a href="">5주차(23.12.18~23.12.26)</a></li>
 </ul>
+</detail>
 
-
-# Ground Rule
+# 📚 Ground Rule
 
 - [Branch Strategy](https://github.com/techitPlus-FE-team3/open_market_projerct/wiki/Branch-strategy)
 - [Commit Convention](https://github.com/techitPlus-FE-team3/open_market_projerct/wiki/Commit-convention)
