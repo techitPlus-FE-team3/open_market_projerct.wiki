@@ -27,10 +27,10 @@
 <detail>
 <ul>
 <li><a href="https://github.com/techitPlus-FE-team3/open_market_projerct/wiki/1주차(23.11.20~23.11.26)_weeklySession">1주차(23.11.20~23.11.26)</a></li>
-<li><a href="">2주차(23.11.27~23.12.03)</a></li>
-<li><a href="">3주차(23.12.04~23.12.10)</a></li>
-<li><a href="">4주차(23.12.11~23.12.17)</a></li>
-<li><a href="">5주차(23.12.18~23.12.26)</a></li>
+<li><a href="https://github.com/techitPlus-FE-team3/open_market_projerct/wiki/2주차(23.11.27~23.12.03)_weeklySession">2주차(23.11.27~23.12.03)</a></li>
+<li><a href="https://github.com/techitPlus-FE-team3/open_market_projerct/wiki/3주차(23.12.04~23.12.10)_weeklySession">3주차(23.12.04~23.12.10)</a></li>
+<li><a href="https://github.com/techitPlus-FE-team3/open_market_projerct/wiki/4주차(23.12.11~23.12.17)_weeklySession">4주차(23.12.11~23.12.17)</a></li>
+<li><a href="https://github.com/techitPlus-FE-team3/open_market_projerct/wiki/5주차(23.12.18~23.12.26)_weeklySession">5주차(23.12.18~23.12.26)</a></li>
 </ul>
 </detail>
 
