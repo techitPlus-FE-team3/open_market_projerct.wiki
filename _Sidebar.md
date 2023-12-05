@@ -22,6 +22,7 @@
 <li><a href="https://github.com/techitPlus-FE-team3/open_market_projerct/wiki/23.12.01_dailyScrum">23.12.01</a></li>
 </ul>
 </details>
+<details>
 <summary>3주차(23.12.04~23.12.10)</summary>
 <ul>
 <li><a href="https://github.com/techitPlus-FE-team3/open_market_projerct/wiki/23.12.04_dailyScrum">23.12.04</a></li>
