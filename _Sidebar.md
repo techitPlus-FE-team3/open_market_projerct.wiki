@@ -42,6 +42,16 @@
 <li><a href="https://github.com/techitPlus-FE-team3/open_market_projerct/wiki/23.12.15_dailyScrum">23.12.15</a></li>
 </ul>
 </details>
+<details>
+<summary>5주차(23.12.18~23.12.26)</summary>
+<ul>
+<li><a href="https://github.com/techitPlus-FE-team3/open_market_projerct/wiki/23.12.18_dailyScrum">23.12.18</a></li>
+<li><a href="https://github.com/techitPlus-FE-team3/open_market_projerct/wiki/23.12.19_dailyScrum">23.12.19</a></li>
+<li><a href="https://github.com/techitPlus-FE-team3/open_market_projerct/wiki/23.12.20_dailyScrum">23.12.20</a></li>
+<li><a href="https://github.com/techitPlus-FE-team3/open_market_projerct/wiki/23.12.21_dailyScrum">23.12.21</a></li>
+<li><a href="https://github.com/techitPlus-FE-team3/open_market_projerct/wiki/23.12.22_dailyScrum">23.12.22</a></li>
+</ul>
+</details>
 
 <h2>📆 Weekly Session<h2>
 <detail>
